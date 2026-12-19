@@ -1,0 +1,22 @@
+2026-12-18 20:18:42  INFO     main              ============================================================
+2026-12-18 20:18:42  INFO     main              Rapor programı başladı
+2026-12-18 20:18:42  INFO     rapor.veri        siparisler   okundu:   99441 satır
+2026-12-18 20:18:42  INFO     rapor.veri        kalemler     okundu:  112650 satır
+2026-12-18 20:18:42  INFO     rapor.veri        odemeler     okundu:  103886 satır
+2026-12-18 20:18:42  INFO     rapor.veri        yorumlar     okundu:   99224 satır
+2026-12-18 20:18:42  INFO     rapor.veri        musteriler   okundu:   99441 satır
+2026-12-18 20:18:42  INFO     rapor.veri        urunler      okundu:   32951 satır
+2026-12-18 20:18:42  INFO     rapor.veri        saticilar    okundu:    3095 satır
+2026-12-18 20:18:42  INFO     rapor.veri        ceviri       okundu:      71 satır
+2026-12-18 20:18:43  WARNING  rapor.temizlik    [yorumlar] Bir siparişe birden fazla yorum: 551 kayıt → En son yorum tutuldu
+2026-12-18 20:18:43  WARNING  rapor.temizlik    [urunler] Kategori boş: 610 kayıt → 'bilinmiyor' yazıldı
+2026-12-18 20:18:43  INFO     rapor.temizlik    Temizlik tamamlandı: 2 sorun türü bulundu
+2026-12-18 20:18:43  INFO     rapor.temizlik    Analiz tabloları: 98666 sipariş, 112101 kalem
+2026-12-18 20:18:43  INFO     main              Rapor tipi: Haftalık · 1 dönem
+2026-12-18 20:18:43  INFO     rapor.analiz      Analiz edilen dönem (Haftalık): 20.08.2018 – 26.08.2018
+2026-12-18 20:18:43  WARNING  main              UYARI [kritik] Ciro geçen haftaya göre %48,9 düştü (eşik: %20).
+2026-12-18 20:18:43  WARNING  main              UYARI [dikkat] 3 olağandışı gün (normale göre ciro farkı): 23.08 Per (%-50), 24.08 Cum (%-68), 26.08 Paz (%-71).
+2026-12-18 20:18:43  WARNING  main              UYARI [dikkat] 15 satıcının son 4 hafta içindeki siparişlerinin %30'dan fazlası geç teslim edildi (liste satıcılar bölümünde).
+2026-12-18 20:18:43  INFO     rapor.grafikler   9 grafik çizildi → /Users/ardab/Desktop/olist_rapor/grafikler/Haftalik_2018-08-20
+2026-12-18 20:18:44  INFO     rapor.pdf_rapor   PDF kaydedildi: /Users/ardab/Desktop/olist_rapor/raporlar/Haftalik_Rapor_2018-08-20.pdf
+2026-12-18 20:18:44  INFO     main              Bitti: 1 rapor 1.7 saniyede üretildi.

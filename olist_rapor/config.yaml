@@ -1,0 +1,42 @@
+
+#  GÖREV : Programın ayar dosyası. Kodu açmadan programın davranışını değiştirirsiniz.
+#  BU DOSYADA AYARLANANLAR
+#    1. klasorler : Verinin okunacağı ve raporların kaydedileceği klasörler
+#    2. rapor     : Rapor dönemi (haftalık/aylık), şirket adı, liste uzunlukları
+#    3. uyarilar  : Otomatik uyarıların eşik değerleri (S9–S13 soruları)
+#
+#  Bu dosyayı rapor/ayarlar.py okur. YAML biçiminde girinti (boşluk) önemlidir:
+#  alt ayarlar 2 boşluk içeride yazılır. Sekme (Tab) karakteri kullanmayın.
+# ==============================================================================
+
+# ---- 1. KLASÖRLER --------------------------------------------------------------
+# Yollar program klasörüne göredir. "veri" yazmak, olist_rapor/veri demektir.
+klasorler:
+  veri: veri            # Olist CSV dosyalarının olduğu klasör
+  raporlar: raporlar    # PDF raporlarının kaydedileceği klasör
+  grafikler: grafikler  # Grafik resimlerinin kaydedileceği klasör
+  loglar: loglar        # Log (kayıt) dosyalarının klasörü
+
+# ---- 2. RAPOR AYARLARI -----------------------------------------------------------
+rapor:
+  # ---- RAPOR DÖNEMİ: buradan değiştirin ----
+  #   haftalik : Pazartesi-Pazar arası, geçen haftayla karşılaştırır
+  #   aylik    : Ayın tamamı, geçen ayla VE geçen yılın aynı ayıyla karşılaştırır
+  # (Komut satırında --dönem yazılırsa o seferlik bu ayarın yerine o kullanılır.)
+  donem: haftalik
+
+  sirket_adi: "Olist Mağazası"   # PDF'in başlığında ve sayfa üstlerinde görünür
+  trend_donem_sayisi: 12         # Trend grafiğinde kaç dönem (hafta ya da ay) geriye bakılsın
+  top_n: 10                      # "En çok satan" listelerinde kaç satır olsun
+
+# ---- 3. OTOMATİK UYARI EŞİKLERİ ------------------------------------------------
+# Bu değerler aşıldığında PDF'in ilk sayfasındaki "Uyarılar" kutusuna satır eklenir.
+uyarilar:
+  ciro_dusus_yuzde: 20        # S9 : Ciro önceki döneme göre %20'den fazla düşerse uyar (kritik)
+  gec_teslim_yuzde: 10        # S10: Geç teslim oranı %10'u geçerse uyar (kritik)
+  min_ortalama_puan: 4.0      # S11: Ortalama yorum puanı bunun altına inerse uyar
+  anomali_z_skoru: 2.0        # S12: Bir günün cirosu ortalamadan 2 standart sapma uzaksa olağandışı say
+  satici_min_siparis: 5       # S13: Satıcı uyarısı için en az teslim edilmiş sipariş sayısı
+  satici_gec_yuzde: 30        # S13: Siparişlerinin %30'undan fazlası geç kalan satıcı riskli sayılır
+
+
